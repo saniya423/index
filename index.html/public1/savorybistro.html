@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="./savorybistro.css">
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    color: #333;
+}
+nav{
+    background-color: rgba(11, 11, 11, 0.9);
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    color: #d4af37;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #d4af37;
+}
+.hero{
+    height: 100vh;
+    background:linear-gradient(rgba(49, 52, 52, 0.5),rgba(0, 0, 0, 0.5)),url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23654321" width="1200" height="800"/><circle cx="300" cy="200" r="150" fill="%23987654" opacity="0.3"/><circle cx="900" cy="600" r="200" fill="%23543210" opacity="0.3"/></svg>');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: rgb(136, 157, 1);
+}
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: #d4af37;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3rem, transform 0.3s;
+}
+.htn:hover {
+    background: #c49b2d;
+    transform: translate(-2px);
+}
+
+section{
+    padding: 5rem 2rem;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #d4af37;
+}
+
+.about{
+    background: #f9f9f9;
+}
+.about-content{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image{
+    flex: 1;
+    height: 400px;
+    background: linear-gradient(135deg, #d4af37 0%, #c49b2d 100%);
+    border-radius: 10px;   
+}
+
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.menu-item{
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0,0,0.1);
+    transition: transform 0.3s;
+    border: 2px solid #d4af37;
+}
+
+.menu-item:hover{
+    transform: translate(-5px);
+}
+
+.menu-item h3{
+    color: #d4af37;
+    margin-bottom: 0.5rem;
+}
+
+.price{
+    color: #666;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.Gallery {
+    background: #f9f9f9;
+}
+.Gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.Gallery-item {
+    height: 200px;
+    background: linear-gradient(135deg, #f3f0ee 0%, #f1f0ee 100%);
+    border-radius: 100px;
+    transition: transform 0.5s;
+    width: 200px;
+
+}
+img{
+    border-radius: 15px;
+     border: 5px solid #d4af37;
+     width: 200px;
+}
+
+.Gallery-item:hover {
+    transform: scale(1.05);
+}
+
+.contact-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-info h3{
+    color: #d4af37;
+    margin-bottom: 1rem;
+}
+
+.contact-info p{
+    margin-bottom: 1rem;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+form button {
+    width: 100%;
+    padding: 1rem;
+    background: #d4af37;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover{
+    background: #c49b2d;
+}
+
+footer{
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+@media (max-width: 786px) {
+    .hero-content h1{
+        font-size: 2.5rem;
+    }
+    .about-content,
+    .contact-content {
+        flex-direction: column;
+    }
+    nav ul{
+        gap: 1rem;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Savory Bistro</div>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#menu">menu</a></li>
+            <li><a href="#Gallery">Gallery</a></li>
+            <li><a href="#Contact">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div>
+                <h1>Welcome to Savory Bistro</h1>
+                <p>Experience culinary excellence in every bite</p>
+                <a href="#menu" class="btn">View our menu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p style="margin-bottom: 1rem;">At Savory Bistro, we believe that great food brings people together. Since 2010, we've been serving exceptional dishes crafted with locally seurced ingredients and a passion for culinary artistry.</p>
+            <p style="margin-bottom: 1rem;"> our chef-driven menu features contemporary cuisine with classic influences, ensuring every visit is a memorable dining experience</p>
+            <p>Join us for an unforgettable meal in our warm and inviting atmosphere</p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <div class="container">
+            <h2>Our menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Grilled salmon</h3>
+                    <p>Fresh Atlantic salmon with herb butter, seasonal vegetables, and lemon risotto</p>
+                    <p class="price">$28</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Ribeye Steak</h3>
+                    <p>12oz prime ribeye with truffle mashed potatoes and red wine reduction</p>
+                    <p class="price
+                    ">$42</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Mushroom Risotto</h3>
+                    <p>Mushroom arborio rice with wild mushroom, parmesan, and white truffle oil</p>
+                    <p class="price">$24</p>
+                </div>
+
+                <div class="menu-item">
+                    <h3>Lobster pasta</h3>
+                    <p>fresh lobster tail with linguine in a creamy tomato basil sauce</p>
+                    <p class="price">$36</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Duck Confit</h3>
+                    <p>Slow-cooked duck leg with roasted root vegetables and cherry reduction</p>
+                    <p class="price">$32</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Chocolate Souffle</h3>
+                    <p>Classic french Chocolate Souffle with vanilla bean ice cream</p>
+                    <p class="price">$12</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Gallery" class="Gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="Gallery-grid">
+            <span class="Gallery-item"><img src="https://www.thecookierookie.com/wp-content/uploads/2023/05/featured-grilled-salmon-recipe.jpg" alt="Grilled salmon" height="200px"></span>
+            <!-- <span class="Gallery-item"><img src="https://www.tastingtable.com/img/gallery/the-chef-approved-method-for-cooking-a-perfect-ribeye-steak-at-home/intro-1731623095.jpg" alt="Ribeye Steak" height="200px"></span> -->
+            <span class="Gallery-item"><img src="https://veganhuggs.com/wp-content/uploads/2018/04/instant-pot-mushroom-risotto-in-bowl-1.jpeg" alt="Mushroom Risotto" height="200px"></span>
+            <span class="Gallery-item"><img src="https://figandoliveplatter.com/wp-content/uploads/2022/08/MG_5507-2.jpg" alt="Lobster pasta" height="200px"></span>
+            <span class="Gallery-item"><img src="https://ediblesacramento.com/wp-content/uploads/2023/02/Duck-confit.jpg" alt="Duck Confit" height="200px"></span>
+            <span class="Gallery-item"><img src="https://lifeloveandgoodfood.com/wp-content/uploads/2020/02/Chocolate-Souffle_03_1200x1200.jpg" alt="Chocolate Souffle" height="200px"></span>
+            <span class="Gallery-item"><img src="https://justcook.butcherbox.com/wp-content/uploads/2019/11/Perfect-Pan-Seared-Ribeye-Steak.jpg" alt="Ribeye Steak" height="200px"></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="container">
+        <div class="container"></div>
+
+    </section>
+    <h2>Contact Us</h2>
+    <div class="contact-content">
+        <div class="contact-info">
+            <h3>Visit Us</h3>
+            <p><strong>Address:</strong><br>123 Gourment street <br>Food District, FD 12345</p>
+            <p><strong>Phone:</strong><br>(555) 123-4567</p>
+            <p><strong>Hours:</strong><br>Mon-Thu: 5pm-10pm <br>Fri-sat: 5pm-11pm <br>sun: 4pm-9pm</p>
+            <p><strong>Email:</strong><br>info@savorybistro.com</p>
+        </div>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="el" placeholder="Your number ">
+            <textarea rows="5" placeholder="your message" required></textarea>
+            <button type="submit">Send message</button>
+        </form>
+    </div>
+</section>
+<footer>
+    <p>&copy; 2025 Savory Bistro. All rights reserved</p>
+</footer>
+</body>
+</html>
